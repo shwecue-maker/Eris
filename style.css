@@ -1,0 +1,169 @@
+/* ===== Soft Blue Theme ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #eaf3fb;
+    color: #2c3e50;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #1a3c6e;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #2a6eb5;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #cfe0f5;
+}
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(42, 110, 181, 0.15);
+    border: 1px solid #d6e6f9;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #1a3c6e;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bdd5f3;
+    border-radius: 6px;
+    font-size: 16px;
+    background: #f7fbff;
+    transition: border 0.2s;
+}
+
+input:focus, select:focus {
+    border-color: #2a6eb5;
+    outline: none;
+    background: #ffffff;
+}
+
+button {
+    background: #2a6eb5;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background: #1f588f;
+    transform: translateY(-2px);
+}
+
+.results {
+    margin-top: 20px;
+}
+
+.result-item {
+    background: #f0f7ff;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    border: 1px solid #cfe0f5;
+}
+
+.summary {
+    font-size: 18px;
+    margin-top: 20px;
+    padding: 15px;
+    background: #5cbdf6;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.summary.negative {
+    background: #f66c6c;
+}
+
+.goal-categories {
+    margin-top: 15px;
+}
+
+.category-input {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.category-input input {
+    flex: 1;
+    margin-right: 10px;
+}
+
+.remove-btn {
+    background: #f66c6c;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.emergency-index {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.index-bar {
+    flex: 1;
+    height: 20px;
+    background: #e1ebf9;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-right: 10px;
+}
+
+.index-fill {
+    height: 100%;
+    background: #2a6eb5;
+    border-radius: 10px;
+}
